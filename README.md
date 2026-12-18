@@ -27,7 +27,7 @@ O projeto desenrola-se em torno de um *pipeline* metodológico estruturado nas s
 
 ## Instalação e Uso
 ```bash
-git clone https://github.com/guilherme-puga-a22306246/AISIC-Lab-Portuguese-Parliament
+git clone https://github.com/guipuga/AISIC-Lab-Portuguese-Parliament
 
 # Criar o ambiente
 python -m venv venv
